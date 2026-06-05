@@ -1,0 +1,8 @@
+streamlit
+pandas
+scikit-learn
+matplotlib
+pdfplumber
+python-docx
+pillow
+pytesseract
